@@ -1,31 +1,105 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Mohamed Adel
-=====================================================================================================================================
+<div align="center">
 
-Front-End Developer & Web Designer
-----------------------------------
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Mohamed%20Adel&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Front-End%20Developer%20%26%20Website%20Designer&descSize=20&descAlignY=58" alt="Mohamed Adel" />
 
-I started learning the basics of programming, web design, and front-end development in general two years ago, and now I've become proficient in designing attractive websites, which makes me happy. Every mistake I make, I learn from; I don't ignore it so I don't make it again
+<a href="https://mhamad7dev.github.io/Mohamed-Adel-S.website/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Mohamed+Adel+%F0%9F%91%8B;I+design+%26+build+responsive+websites;Learning+Back-End+Development+%F0%9F%9A%80;Next+stop%3A+Flutter+%26+Dart+%F0%9F%93%B1" alt="Typing SVG" />
+</a>
 
-* 🌍  I'm based in Syria
-* 🖥️  See my portfolio at [My simple portfolio where I share my projects and helpful Coding tutorials](http://mhamad7dev.github.io/Mohamed-Adel-S.website/)
-* ✉️  You can contact me at [mohamadinocraft12@gmail.com](mailto:mohamadinocraft12@gmail.com)
-* 🧠  I'm currently learning Back-End development
+<br/>
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" title="NextJs" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mhamad7dev.github.io/Mohamed-Adel-S.website/)
+[![Instagram](https://img.shields.io/badge/Instagram-mhamad.adil.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mhamad.adil.dev)
+[![Telegram](https://img.shields.io/badge/Telegram-Mhamad7Dev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Mhamad7Dev)
 
-### Socials
+<img src="https://komarev.com/ghpvc/?username=mhamad7dev&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 
-<p align="left"> <a href="https://www.github.com/mhamad7dev " target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
-<a href="https://www.github.com/mhamad7dev " target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/mhamad7dev ?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
-### Badges
+</div>
 
-<b>My GitHub Stats</b>
+---
 
-<a href="http://www.github.com/mhamad7dev "><img src="https://github-readme-stats.vercel.app/api?username=mhamad7dev &show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="mhamad7dev 's GitHub stats" /></a>
+## 👨‍💻 About Me
 
-<b>Top Repositories</b>
+I'm **Mohamed Adel**, a **Front-End Developer & Website Designer** who loves turning ideas into clean, responsive and modern websites. I also share what I learn through coding tutorials, so others can learn alongside me.
 
-<div width="100%" align="center"><a href="https://github.com/mhamad7dev /3D-PORTFOLIO " align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=mhamad7dev &repo=3D-PORTFOLIO &title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/mhamad7dev /Weather-App " align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=mhamad7dev &repo=Weather-App &title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+- 🎨 I design and build responsive, user-friendly websites
+- 🔧 Currently learning **Back-End development** (Node.js, Express.js, APIs & databases)
+- 📱 Next on my roadmap: **Flutter & Dart** to build Android apps
+- 📚 I publish **coding tutorials** on my website and Instagram
+- 📢 I post my projects on Telegram with **Live Demo + Code Repository** links
+
+<p align="center"><i>أبني مواقع أنيقة وسريعة، وبشارك كل شي بتعلمو مع الناس 💙</i></p>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js,html,css,nodejs,express,tailwind,bootstrap&perline=7" alt="Tech stack" />
+
+</div>
+
+| Area | Technologies |
+|------|--------------|
+| **Front-End** | JavaScript, HTML, CSS, TailwindCSS, Bootstrap |
+| **Back-End** | Node.js, Express.js |
+
+---
+
+## 🚀 Learning Roadmap
+
+| Stage | Focus | Status |
+|-------|-------|--------|
+| 🎨 Front-End | Responsive websites & modern UI | ✅ Building daily |
+| ⚙️ Back-End | APIs, Node.js, Express.js, databases | 🔄 In progress |
+| 📱 Mobile | Flutter & Dart for Android apps | 🎯 Up next |
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=flutter,dart&perline=2" alt="Up next: Flutter and Dart" />
+
+</div>
+
+---
+
+## 🌐 My Work
+
+| | |
+|---|---|
+| 💼 **Portfolio & Tutorials** | [mhamad7dev.github.io/Mohamed-Adel-S.website](https://mhamad7dev.github.io/Mohamed-Adel-S.website/) |
+| 📢 **Projects (Live Demo + Code)** | [t.me/Mhamad7Dev](https://t.me/Mhamad7Dev) |
+| 📸 **Coding Posts** | [@mhamad.adil.dev](https://www.instagram.com/mhamad.adil.dev) |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=mhamad7dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhamad7dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=mhamad7dev&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+Have a project in mind, or just want to say hi? Reach out anytime.
+
+[![Portfolio](https://img.shields.io/badge/Visit%20my%20Website-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mhamad7dev.github.io/Mohamed-Adel-S.website/)
+[![Instagram](https://img.shields.io/badge/Follow%20on%20Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mhamad.adil.dev)
+[![Telegram](https://img.shields.io/badge/Join%20my%20Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Mhamad7Dev)
+
+<br/>
+
+**⭐ Keep learning. Keep building. ⭐**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="footer" />
+
+</div>
